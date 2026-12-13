@@ -22,3 +22,6 @@
 assets/brand/key-visual/、logo/、favicon/、archive/；每份素材記錄版本、用途、來源與尺寸。公開品牌頁為 brand/index.html。
 ## SVG 向量資產更新
 主標誌 assets/brand/logo/yiyu-seal.svg；精簡標誌 assets/brand/logo/yu-mark.svg；favicon assets/brand/favicon/favicon.svg。從已確認原圖輪廓描摹、平滑化，透明背景；品牌標誌使用暖金漸層，favicon 使用單色暖金。不是重新生成造型，也不保留點陣金屬顆粒。原始 PNG 仍未提交。16px 實際瀏覽器辨識待測。
+
+## 標誌母版比例（2026-12-13）
+所有 Logo 與 favicon 的標準母版皆採 1:1 正方形畫布；SVG 固定 width/height 256、viewBox 0 0 256 256、preserveAspectRatio xMidYMid meet，透明背景。保留現有輪廓與比例，不拉伸、不裁切。未來點陣輸出使用 1:1 尺寸（建議 Logo 512/1024/2048 px，favicon 16/32/48/180/512 px）；原始設計稿原樣歸檔。橫式、扁式、文字搭配或其他 lockup 日後獨立設計與命名，不覆蓋正方形母版。主視覺插畫不受此規則限制。
