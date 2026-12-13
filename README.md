@@ -1,4 +1,4 @@
-# EDvolution — The Evolution of Human Learning
+# 奇點 — 人類賦能與學習演進計畫
 
 > Transform Education. Empower Humanity.
 
@@ -6,7 +6,7 @@ AI 時代的人類學習演進計畫。全民 AI 賦能，是我們的使命；�
 
 **Open by Default:** 公開願景、方法、商業計畫、募資假設、競品研究、試辦成果及失敗經驗。不因擔心模仿而隱藏資訊。保護學生個資、憑證及依法受限制的資料。
 
-EDvolution 是暫定代號，尚未完成台灣商標查核。
+奇點是選定的主要發展品牌（研究代號）；EDvolution 為歷史代號。台灣第41類同名商標存在高度重疊，正式商業使用暫緩，詳見品牌研究。
 
 第一個原型：[可可數學探險學院](https://yaomi-teacher.github.io/math-classes/)。現階段為商業及教育成效驗證，非已取得訂單或政府認可。
 
@@ -23,6 +23,7 @@ EDvolution 是暫定代號，尚未完成台灣商標查核。
 - [Audience-specific film strategy](media/VIDEO-STRATEGY.md)
 - [Vision film storyboard](media/VISION-FILM.md)
 
-v0.2 | 2026-12-13 | Living project. Everyone can learn, create, and evolve.
+v0.4 | 2026-12-13 | Living project. Everyone can learn, create, and evolve.
 
 公開可閱不等於已授予特定開源授權；正式授權條款待決定。
+- [持續研究與實證議程](docs/RESEARCH-AGENDA.md)
