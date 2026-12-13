@@ -1,0 +1,2 @@
+# Brand research
+EDvolution = Education + Evolution; working title, not cleared for commercial use. 海外同名教育服務： https://edvolution.io/ 、https://www.linkedin.com/company/myedvolution 、https://www.edvolutionconsulting.com/ 、https://www.edvolution.services/ 、https://edvolution.uk/ 。美國第41類教育培訓商標紀錄（第三方索引，官方權利狀態待核對）：https://www.trademarkelite.com/trademark/trademark-detail/86464178/EDVOLUTION 。台灣尚未完成官方個案檢索，不宣稱可註冊。正式品牌確定前查智慧財產局文字及近似商標、第9/41/42類依實際服務判斷、公司名稱及網域。命名不阻礙實證。
