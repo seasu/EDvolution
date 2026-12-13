@@ -20,3 +20,5 @@
 歡迎參考色票與設計規範、製作教育合作素材；不得暗示官方認可、冒充品牌或宣稱合作已成立。正式素材授權條款待確認。公開可閱並非自動授予商標使用權。
 ## 素材目錄
 assets/brand/key-visual/、logo/、favicon/、archive/；每份素材記錄版本、用途、來源與尺寸。公開品牌頁為 brand/index.html。
+## SVG 向量資產更新
+主標誌 assets/brand/logo/yiyu-seal.svg；精簡標誌 assets/brand/logo/yu-mark.svg；favicon assets/brand/favicon/favicon.svg。從已確認原圖輪廓描摹、平滑化，透明背景；品牌標誌使用暖金漸層，favicon 使用單色暖金。不是重新生成造型，也不保留點陣金屬顆粒。原始 PNG 仍未提交。16px 實際瀏覽器辨識待測。
