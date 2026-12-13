@@ -1,6 +1,6 @@
-# 品牌研究與命名策略 v0.4
+# 以漁｜品牌定位及命名研究
 
-**最新決策（2026-12-13）：** 正式品牌待定；不將「奇點」或「起點」用作商業品牌。使用完整敘事「每個人，都是無限可能的起點」。依台灣商標法第36條，符合誠信商業習慣且非商標使用的描述性用語可能不受商標權拘束；具體版面、來源識別與混淆風險仍需個案判斷。智慧局說明：https://www.tipo.gov.tw/tw/trademarks/568-7607.html 。避免把起點單獨設計為商標、頁首品牌、服務名稱或品牌式片尾。正式命名與清權可延後，但上市前須完成。
+**歷史決策（2026-12-13）：** 正式品牌待定；不將「奇點」或「起點」用作商業品牌。使用完整敘事「每個人，都是無限可能的起點」。依台灣商標法第36條，符合誠信商業習慣且非商標使用的描述性用語可能不受商標權拘束；具體版面、來源識別與混淆風險仍需個案判斷。智慧局說明：https://www.tipo.gov.tw/tw/trademarks/568-7607.html 。避免把起點單獨設計為商標、頁首品牌、服務名稱或品牌式片尾。正式命名與清權可延後，但上市前須完成。
 
 ## 歷史研究（保留，不代表現行品牌決策）
 # 奇點 — 品牌研究 v0.4
@@ -18,3 +18,6 @@
 ## 歷史
 # Brand research
 EDvolution = Education + Evolution; working title, not cleared for commercial use. 海外同名教育服務： https://edvolution.io/ 、https://www.linkedin.com/company/myedvolution 、https://www.edvolutionconsulting.com/ 、https://www.edvolution.services/ 、https://edvolution.uk/ 。美國第41類教育培訓商標紀錄（第三方索引，官方權利狀態待核對）：https://www.trademarkelite.com/trademark/trademark-detail/86464178/EDVOLUTION 。台灣尚未完成官方個案檢索，不宣稱可註冊。正式品牌確定前查智慧財產局文字及近似商標、第9/41/42類依實際服務判斷、公司名稱及網域。命名不阻礙實證。
+## 現行決策
+以漁定位為新世代教育品牌，不以「人類學習演進計畫」作公開品牌稱呼。使命是培養自主探索、思考與創造能力，AI 是重要工具而非唯一目的。品牌商標清權仍未完成。
+品牌故事以人為主角，魚代表外部提供的成果，漁具代表工具，漁代表自主能力。首頁五幕 40 秒故事，採 Three.js r170、固定 CDN 版本與無 WebGL 靜態 SVG 降級。舊影片移至 media/vision-film.html。尚未做瀏覽器驗收。
