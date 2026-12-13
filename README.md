@@ -33,4 +33,4 @@ v0.4 | 2026-12-13 | Living project. Everyone can learn, create, and evolve.
 - [CI 規範](docs/CI-GUIDELINES.md)
 - [素材索引](assets/brand/README.md)
 - [CSS 色彩變數](assets/brand/tokens.css)
-以漁為發展中品牌候選；原始圖檔仍待提交，商標與正式授權待確認。
+以漁為發展中品牌候選；SVG 主標誌、精簡標誌及 favicon 已提交，原始 PNG 仍待提交，商標與正式授權待確認。
