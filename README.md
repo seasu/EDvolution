@@ -1,12 +1,12 @@
-# AI 時代的人類賦能與學習演進計畫
+# 以漁｜新世代教育品牌
 
 > Transform Education. Empower Humanity.
 
-AI 時代的人類學習演進計畫。全民 AI 賦能，是我們的使命；教育演進，是我們的方法；學校，是我們的起點；全社會，是未來的實踐場域。
+以漁定位為新世代教育品牌，不以「人類學習演進計畫」作公開品牌稱呼。使命是培養自主探索、思考與創造能力，AI 是重要工具而非唯一目的。品牌商標清權仍未完成。
 
 **Open by Default:** 公開願景、方法、商業計畫、募資假設、競品研究、試辦成果及失敗經驗。不因擔心模仿而隱藏資訊。保護學生個資、憑證及依法受限制的資料。
 
-正式品牌名稱待定。EDvolution 為歷史代號；「奇點」保留為品牌研究案例。「每個人，都是無限可能的起點」為理念敘事，非商業品牌。詳見品牌研究。
+現行發展品牌為以漁，正式商標清權待完成。EDvolution 為歷史代號；「奇點」保留為品牌研究案例。「每個人，都是無限可能的起點」為理念敘事，非商業品牌。詳見品牌研究。
 
 第一個原型：[可可數學探險學院](https://yaomi-teacher.github.io/math-classes/)。現階段為商業及教育成效驗證，非已取得訂單或政府認可。
 
@@ -34,3 +34,7 @@ v0.4 | 2026-12-13 | Living project. Everyone can learn, create, and evolve.
 - [素材索引](assets/brand/README.md)
 - [CSS 色彩變數](assets/brand/tokens.css)
 以漁為發展中品牌候選；SVG 主標誌、精簡標誌及 favicon 已提交，原始 PNG 仍待提交，商標與正式授權待確認。
+
+- [品牌首頁](https://seasu.github.io/EDvolution/)
+- [品牌故事動畫](assets/brand/story.js)
+- [多受眾願景影片](media/vision-film.html)
