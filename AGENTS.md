@@ -5,3 +5,5 @@ Open by Default. GitHub is the SSOT. Preserve decisions, research, business plan
 所有網站、教材、動畫、社群與簡報遵循 docs/CI-GUIDELINES.md 及 assets/brand/tokens.css；CI 公開頁 brand/index.html 須與規範同步。保留原始圖稿、版本與衍生檔，禁止虛構圖檔路徑或商標授權。以漁為發展中品牌候選。
 
 品牌資產規則：所有 Logo/favicon 母版固定 1:1 正方形、透明底、保持圖形原比例；未來橫式、扁式或圖文 lockup 另建獨立素材，不覆蓋或拉伸母版。主視覺插畫不受限。
+
+現行公開網站品牌定位（優先於歷史稱謂）：以漁定位為新世代教育品牌，不以「人類學習演進計畫」作公開品牌稱呼。使命是培養自主探索、思考與創造能力，AI 是重要工具而非唯一目的。品牌商標清權仍未完成。 首頁聚焦品牌、教育方法、實際案例；公開商業研究保留但不主導首頁。動畫須可暫停、支援 reduced-motion，無 WebGL 時可閱讀故事。
