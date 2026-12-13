@@ -27,3 +27,10 @@ v0.4 | 2026-12-13 | Living project. Everyone can learn, create, and evolve.
 
 公開可閱不等於已授予特定開源授權；正式授權條款待決定。
 - [持續研究與實證議程](docs/RESEARCH-AGENDA.md)
+
+## 品牌資源
+- [公開 CI 資源中心](https://seasu.github.io/EDvolution/brand/)
+- [CI 規範](docs/CI-GUIDELINES.md)
+- [素材索引](assets/brand/README.md)
+- [CSS 色彩變數](assets/brand/tokens.css)
+以漁為發展中品牌候選；原始圖檔仍待提交，商標與正式授權待確認。
