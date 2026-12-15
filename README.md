@@ -10,6 +10,8 @@
 
 第一個原型：[可可數學探險學院](https://yaomi-teacher.github.io/math-classes/)。現階段為商業及教育成效驗證，非已取得訂單或政府認可。
 
+**願景與案例：** 以漁是願景，提供學理與方法論；各專案是實際運作的案例。案例的成效與失敗回頭成為以漁的證據並公開記錄，以漁不宣稱案例尚未驗證的成效。詳見[願景](docs/VISION.md)與[案例 01](docs/CASE-STUDY-MATH.md)。
+
 ## Documents
 - [AI collaboration rules](AGENTS.md)
 - [Vision & framework](docs/VISION.md)
